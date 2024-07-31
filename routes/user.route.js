@@ -9,6 +9,10 @@ import {
   updateMyProfile,
 } from "../controllers/user.controller.js";
 import { auth } from "../middlewares/auth.middleware.js";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export const userRoute = Router();
 
